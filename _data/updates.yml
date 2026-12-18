@@ -1,4 +1,6 @@
 - date: "Dec 2026"
+  content: "Launched <a href=\"https://lemduc.com\" target=\"_blank\">lemduc.com</a>, home for my talks, short trainings and advisory on identity for AI agents, IAM and software architecture, plus short practice notes."
+- date: "Dec 2026"
   content: "Our tool paper <em>ARCADE-Agent: Checking Architecture Before Coding Agents Erode It</em> was accepted at <a href=\"https://conf.researchr.org/home/icse-2027\" target=\"_blank\">ICSE 2027</a> (Tool Demonstration and Data Showcase track), with Tony Nguyen, Saad Shafiq, Joshua Garcia, and Nenad Medvidovic. <a href=\"https://youtu.be/_6CYMsF2qSU\" target=\"_blank\">Watch the demo</a>"
 - date: "Dec 2026"
   content: "Released <a href=\"https://github.com/arcade-agent/arcade-agent/releases/tag/v0.7.0\" target=\"_blank\">arcade-agent v0.7.0</a>, with new features from community contributors."
